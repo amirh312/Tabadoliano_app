@@ -1,0 +1,6 @@
+{
+  "name": "مدیریت تبلیغ و تبادل ایتا",
+  "description": "برنامک ایتا برای ساماندهی تبلیغات، نوبت‌دهی تبادل شبانه و لیستی و پیگیری کانال‌ها ویژه ادمین‌ها",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
