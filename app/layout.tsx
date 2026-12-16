@@ -43,13 +43,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       className={`${vazirmatn.variable} ${ibmPlexMono.variable}`}
       suppressHydrationWarning
     >
-      <head>
+      <body className="min-h-screen antialiased selection:bg-orange-500/20" suppressHydrationWarning>
         <Script
           src="https://developer.eitaa.com/eitaa-web-app.js"
           strategy="beforeInteractive"
         />
-      </head>
-      <body className="min-h-screen antialiased selection:bg-orange-500/20" suppressHydrationWarning>
         {children}
       </body>
     </html>
